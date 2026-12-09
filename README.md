@@ -59,9 +59,9 @@ A demo commercial website for an online bookstore, featuring a cozy atmosphere, 
 
 **Skills**
 
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, CSS, JavaScript(Basic knowledge)
 - **Python:** Basic knowledge, Telegram bot development
 - **Databases:** PostgreSQL, SQL (creating tables, managing data, and writing queries)
-- **Tools:** Visual Studio Code, Git, GitHub, pgAdmin
+- **Tools:** Visual Studio Code, GitHub, pgAdmin
 - **Other:** Responsive Web Design
 
